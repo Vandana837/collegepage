@@ -1,0 +1,236 @@
+<html>
+
+<head>
+    <title>college Fest</title>
+    <style>
+        *{
+            margin:0;
+        }
+        
+        .nav{
+            color:white;
+            background-color:blue;
+        }
+        .nav ul li a{
+            text-decoration: none;
+            color:#ffffff;
+
+            
+            /* list-style: none; */
+        }
+        .nav ul{
+            list-style: none;
+
+        }
+        .image {
+            background-image: url("iisc.jpg");
+            background-repeat: no-repeat;
+            height:700px;
+            background-size: cover;
+
+
+        }
+
+        h3 {
+            color: blue;
+            text-align: center;
+            margin-bottom: 20px;
+
+        }
+
+        .contact {
+            color: white;
+            background-color: black;
+            text-align: center;
+
+        }
+
+         .poster {
+            background-color: white;
+            padding: 0px 150px;
+            border-radius: 10px;
+            width:100%;
+            margin:auto;
+
+            
+        } 
+
+        .guest {
+            text-align: center;
+            margin:auto;
+            background-color: rgb(212, 206, 206);
+            padding:0px 30px;
+            border-radius: 10px;
+    
+        }
+        table{
+    width:100%;
+    margin-top: 20px;
+    border-collapse: collapse; 
+    
+
+}
+
+table, th, td {
+    border: 1px solid black; /* single clean border */
+    text-align: center;
+    padding: 8px;
+}
+
+th {
+    background-color: blue;
+    color:white;
+}
+         
+        
+
+         .form {
+            width:150px;
+            padding:0px 30px;
+            margin:auto;
+            border-radius: 10px;
+            background-color: rgb(212, 206, 206);
+
+        } 
+        .contact a{
+            color:yellow;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="nav">
+        <h2>TechnoFest 2025</h2>
+        <ul>
+            <li><a href="#about">about</a></li>
+            <li><a href="#schedule ">Schedule</a></li>
+            <li><a href="#Guest">Guest</a></li>
+            <li><a href="#register">Register</a></li>
+            <li><a href="#gallery ">Gallery</a></li>
+            <li><a href="#contact ">Contact us</a></li>
+
+        </ul>
+    </div>
+    <div class="image">
+        <h1 style="color:white;text-align:center">Welcome to techFest</h1>
+        <p style="color:white;text-align:center">experience innovation,culture and fun at IISC institution</p>
+
+    </div>
+    
+    <div id="about">
+        <h3>About the Fest</h3>
+
+
+        <p>TechnoFest 2025 is the annual technical festival of [Your College Name], where innovation meets creativity.
+            It's a platform for students, innovators, and tech enthusiasts to showcase their talent, explore new
+            technologies, and engage in exciting competitions.
+
+            From coding challenges and hackathons to workshops, exhibitions, and cultural evenings, TechnoFest promises
+            a perfect blend of knowledge, fun, and networking opportunities.
+
+            Join us for a celebration of ideas, teamwork, and innovation as we create unforgettable memories together.
+            Whether you’re a tech geek, a curious learner, or someone who just loves the festive vibe, TechnoFest 2025
+            welcomes you with open arms!</p>
+    </div>
+    
+    <div id="schedule" class="table">
+        <h3>Event Schedule</h3>
+
+        <table>
+            <tr>
+                <th>Day</th>
+                <th>Event</th>
+                <th>Time</th>
+            </tr>
+            <tr>
+                <td>Day 1</td>
+                <td>coding</td>
+                <td>10:00 AM</td>
+            </tr>
+            <tr>
+                <td>Day 2</td>
+                <td>Dance Battle</td>
+                <td>9:00 AM</td>
+
+            </tr>
+            <tr>
+                <td>Day 3</td>
+                <td>Robotics demo</td>
+                <td>11:00 AM</td>
+            </tr>
+            <tr>
+                <td>Day 4</td>
+                <td>Quize Compitation</td>
+                <td>10:00 AM</td>
+            </tr>
+            <tr>
+                <td>Day 5</td>
+                <td>Battle of Bands</td>
+                <td>2:00 PM</td>
+            </tr>
+
+        </table>
+    </div>
+    
+    <div id="Guest">
+        <h3>Special guest</h3>
+        <div class="guest">
+
+        <img src="ramesh.png" width="100px" height="150px">
+        <h2>Dr Ramesh Aravind</h2>
+        <p>Actor</p>
+        <p><b>Keynote Topic:</b><q>Think Tech,Think Future</q></p>
+    </div>
+    </div>
+    
+    <div  id="register">
+        <h3>Register Form</h3>
+        <div class="form" >
+
+        <form>
+            <input type="text" id="name" name="name" placeholder="first name"><br><br>
+            <input type="text" id="name1" name="name" placeholder="Last name"><br><br>
+            <label>Select events:</label><br><br>
+            <input type="checkbox" id="label" name="box">coding<br>
+            <input type="checkbox" id="label1" name="box1">Dance Battle<br>
+            <input type="checkbox" id="label2" name="box2">Robotics demo<br>
+            <input type="checkbox" id="label3" name="box3">quiz Compitation<br>
+            <input type="checkbox" id="label4" name="box4">Battle of bands<br><br>
+            <label>Preferred track:</label><br><br>
+            <input type="radio" id="track" name="box5">HTML<br>
+            <input type="radio" id="track1" name="box5">CSS<br>
+            <input type="radio" id="track2" name="box5">Javascript<br><br>
+            <input type="submit" value="submit register">
+        </form>
+    </div>
+    </div>
+
+   
+    <div  id="gallery">
+        <h3>Gallery</h3>
+<div class="poster">
+        <img src="dance.webp" height="190px" width="250px" hspace="24">
+        <img src="code.jpg" height="190px" width="250px" hspace="24">
+        <img src="quize.jpg" height="190px" width="250px" hspace="24">
+        <img src="dj.jpg" height="190px" width="250px"  hspace="24">
+    </div>
+    </div>
+    
+    <div id="contact"class="contact">
+        <h3 >Contact us</h3>
+
+        <pre>
+            email:vandanavandy2005@gmail.Com
+            Phone no:8431622194
+            Address:Indian Institute of Science is located in Mathikere, Bangalore
+            Bangalore - 560012, Karnataka, India
+            <a href="https://iisc.ac.in/">visit our college website</a>
+            </pre>
+
+
+    </div>
+
+</body>
+
+</html>
